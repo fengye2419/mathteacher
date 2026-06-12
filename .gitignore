@@ -1,0 +1,10 @@
+backend/data/runtime/*.json
+!backend/data/runtime/.gitkeep
+frontend/node_modules/
+frontend/dist/
+.DS_Store
+
+# SocraticMATH 数据集为 CC BY-NC 4.0（仅限非商用），不纳入版本库。
+# 通过 backend/scripts/fetch_socraticmath.sh 拉取到本地用于调试。
+backend/data/socraticmath/*
+!backend/data/socraticmath/README.md
